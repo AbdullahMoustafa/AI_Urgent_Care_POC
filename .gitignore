@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+data/*.csv
+models/trained/
+.vscode/
+.idea/
+
+# Local-only — not for GitHub
+.claude/
+Documentation/
+memory/
+MEMORY.md
